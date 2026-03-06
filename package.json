@@ -1,5 +1,5 @@
 {
-  "name": "mcp",
+  "name": "@iflow-mcp/hshoja-currency-exchange-mcp-service",
   "version": "1.0.0",
   "description": "Hono.js service with MCP server for currency exchange rates",
   "main": "index.ts",
@@ -7,7 +7,11 @@
     "dev": "tsx watch index.ts",
     "start": "tsx index.ts",
     "mcp-server": "tsx mcp-server.ts",
+    "build": "tsc",
     "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "bin": {
+    "iflow-mcp-hshoja-currency-exchange-mcp-service": "./build/mcp-server.js"
   },
   "keywords": [
     "hono",
